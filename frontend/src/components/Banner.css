@@ -1,0 +1,12 @@
+.banner {
+  display: flex; align-items: center;
+  min-height: min(640px, 80vh);
+  padding: 60px 0;
+  background:
+    linear-gradient(90deg, rgba(11, 11, 12, 0.92) 0%, rgba(11, 11, 12, 0.7) 45%, rgba(11, 11, 12, 0.25) 100%),
+    url("../assets/banner.jpeg") center / cover no-repeat;
+}
+.bannerContent { max-width: 1100px; }
+.banner h1 span { color: var(--accent); }
+.bannerSub { max-width: 46ch; margin: 22px 0 32px; font-size: 1.2rem; color: #d9d9d4; }
+.bannerActions { display: flex; flex-wrap: wrap; gap: 14px; }

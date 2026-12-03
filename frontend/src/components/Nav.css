@@ -1,0 +1,30 @@
+.navBar {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(11, 11, 12, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.navInner {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px 24px; padding: 10px 0;
+}
+.brand {
+  display: flex; align-items: center; gap: 12px;
+  color: var(--text); text-decoration: none;
+  font-family: var(--font-display); font-weight: 700; font-size: 1.5rem;
+  letter-spacing: 0.04em; text-transform: uppercase;
+}
+.logo { width: 44px; height: 44px; border-radius: 8px; object-fit: cover; }
+
+.topMenu {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px;
+  margin: 0; padding: 0; list-style: none;
+}
+.topMenu a:not(.btn) {
+  color: var(--muted); text-decoration: none;
+  font-family: var(--font-display); font-weight: 600; font-size: 1.1rem;
+  letter-spacing: 0.08em; text-transform: uppercase;
+}
+.topMenu a:not(.btn):hover,
+.topMenu a.active { color: var(--accent); }
+.navUser { color: var(--muted); font-size: 0.95rem; }

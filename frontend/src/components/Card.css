@@ -1,0 +1,14 @@
+.card {
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.15s, transform 0.15s;
+}
+.card:hover { border-color: var(--accent); transform: translateY(-3px); }
+.cardImage { width: 100%; height: 170px; object-fit: cover; }
+.cardContent { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 20px; }
+.cardContent h3 { color: yellowgreen; }
+.cardBlurb, .cardDetails { margin: 0; color: var(--muted); }
+.cardDetails { padding-top: 12px; border-top: 1px solid var(--border); color: var(--text); }

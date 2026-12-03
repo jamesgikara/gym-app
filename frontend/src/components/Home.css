@@ -1,0 +1,10 @@
+.membership { background: var(--surface); border-top: 1px solid var(--border); }
+.membershipGrid {
+  display: grid; grid-template-columns: 260px 1fr; gap: 48px; align-items: center;
+}
+.membershipArt { width: 100%; max-width: 260px; margin-inline: auto; }
+
+@media (max-width: 700px) {
+  .membershipGrid { grid-template-columns: 1fr; gap: 24px; }
+  .membershipArt { max-width: 160px; }
+}
